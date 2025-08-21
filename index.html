@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title></title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+      body {
+        font-family: "Poppins", sans-serif;
+        background-color: #f8f9fa;
+      }
+
+      .gradient-bg {
+        background: linear-gradient(135deg, #6e8efb 0%, #4a6cf7 100%);
+      }
+
+      .floating-card {
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+          0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+
+      .skill-bar {
+        height: 8px;
+        border-radius: 4px;
+        background-color: #e9ecef;
+      }
+
+      .skill-progress {
+        height: 100%;
+        border-radius: 4px;
+        transition: width 1.5s ease-out;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="min-h-screen py-12 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mx-auto">
+        <!-- Header Section -->
+        <div
+          class="gradient-bg text-white rounded-t-2xl p-8 md:p-12 text-center relative overflow-hidden"
+        >
+          <div
+            class="absolute -right-10 -top-10 w-32 h-32 rounded-full bg-white opacity-10"
+          ></div>
+          <div
+            class="absolute -left-10 -bottom-10 w-32 h-32 rounded-full bg-white opacity-10"
+          ></div>
+
+          <div class="relative z-10">
+            <img
+              src="budi agung.png"
+              alt="Foto profesional dengan background netral ekspresi percaya diri"
+              class="w-32 h-32 rounded-full mx-auto border-4 border-white border-opacity-30 mb-6"
+            />
+            <h1 class="text-3xl md:text-4xl font-bold mb-2">Budi Agung</h1>
+            <p class="text-xl text-white text-opacity-90 mb-4">Hai Wellcome To Budi Agung School Plis Click In The Button in logo School </p>
+            <div class="flex justify-center space-x-4">
+              <a href="#" class="text-white hover:text-blue-200 transition">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm-2 16h-2v-6h2v6zm-1-6.891c-.607 0-1.1-.496-1.1-1.109 0-.612.492-1.109 1.1-1.109s1.1.497 1.1 1.109c0 .613-.493 1.109-1.1 1.109zm8 6.891h-1.998v-2.861c0-1.881-2.002-1.722-2.002 0v2.861h-2v-6h2v1.093c.872-1.616 4-1.736 4 1.548v3.359z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="text-white hover:text-blue-200 transition">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main Content -->
+        <div
+          class="bg-white rounded-b-2xl floating-card p-8 md:p-12 divide-y divide-gray-100"
+        >
+          <!-- Profile Section -->
+          <div class="pb-8 mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+              <span
+                class="w-8 h-8 rounded-full gradient-bg text-white flex items-center justify-center mr-3"
+                >P</span
+              >
+              Profil Singkat Sekolah Budi Agung
+            </h2>
+            <p class="text-gray-600 leading-relaxed">
+               Profil Singkat Sekolah Budi Agung
+- Tanggal Berdiri: 15 Juli 2002
+
+- Yayasan Pendiri: Yayasan Hakka Indonesia, yang didirikan pada 8 Agustus 1999
+
+- Jenjang Pendidikan: Playgroup, TK, SD, SMP, SMA, dan SMK
+- Bahasa Pengantar: Bahasa Indonesia, Bahasa Inggris, dan Bahasa Mandarin
+
+- Alamat: Jl. Terusan Bandengan Utara No. 95, Blok F, Pejagalan, Penjaringan, Jakarta Utara
+
+- Ciri Khas: Pendidikan tiga bahasa dan pendekatan multikultural
+- Akreditasi: A (terakhir pada tahun 2019)
+
+Sekolah ini dikenal dengan pendekatan pendidikan yang modern dan multibahasa, serta telah mendapat kepercayaan luas dari masyarakat sejak awal berdirinya
+
+            </p>
+          </div>
+
+          <!-- Pengalaman Section -->
+          <div class="py-8 mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+              <span
+                class="w-8 h-8 rounded-full gradient-bg text-white flex items-center justify-center mr-3"
+                >E</span
+              >
+              Pengalaman Kerja
+            </h2>
+
+            <div class="space-y-8">
+              <!-- Experience 1 -->
+              <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/4 mb-4 md:mb-0">
+                  <div
+                    class="bg-blue-50 text-blue-800 text-sm font-medium rounded-lg px-3 py-1 w-fit"
+                  >
+                    2021 - Sekarang
+                  </div>
+                </div>
+                <div class="md:w-3/4">
+                  <h3 class="text-xl font-semibold text-gray-800 mb-1">
+                    Peran Leader
+                  </h3>
+                  <p class="text-gray-500 mb-2">Nama Perusahaan</p>
+                  <ul class="text-gray-600 list-disc pl-5 space-y-1">
+                    <li>
+                      Mempimpin tim dengan efektif dan memastikan kolaborasi
+                      yang baik antar anggota
+                    </li>
+                    <li>
+                      Menjadi perwakilan perusahaan dalam berbagai acara
+                      pemasaran
+                    </li>
+                    <li>
+                      Membantu dalam rekrutmen dan pelatihan anggota tim baru
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Experience 2 -->
+              <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/4 mb-4 md:mb-0">
+                  <div
+                    class="bg-blue-50 text-blue-800 text-sm font-medium rounded-lg px-3 py-1 w-fit"
+                  >
+                    2019 - 2021
+                  </div>
+                </div>
+                <div class="md:w-3/4">
+                  <h3 class="text-xl font-semibold text-gray-800 mb-1">
+                    Peran Unsher
+                  </h3>
+                  <p class="text-gray-500 mb-2">Perusahaan (-)/p></p>
+                  <ul class="text-gray-600 list-disc pl-5 space-y-1">
+                    <li>
+                      Membuat Suatu Kinerja Tim Menjadi Saling lebih Terbuka
+                      jika ada sesuatu yang tidak mengenakan
+                    </li>
+                    <li>
+                      Menyampaikan presentasi kepada klien dengan simpel tetapi
+                      mudah di pahami
+                    </li>
+                    <li>
+                      Membantu menyelesaikan konflik antar tim dengan pendekatan
+                      komunikasi efektif
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skills Section -->
+          <div class="py-8 mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+              <span
+                class="w-8 h-8 rounded-full gradient-bg text-white flex items-center justify-center mr-3"
+                >K</span
+              >
+              Kemampuan
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <!-- Soft Skills -->
+              <div>
+                <h3 class="text-lg font-semibold text-gray-800 mb-4">
+                  Soft Skills
+                </h3>
+                <div class="space-y-4">
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-sm font-medium text-gray-700"
+                        >Komunikasi & Sosialisasi</span
+                      >
+                      <span class="text-xs text-gray-500">95%</span>
+                    </div>
+                    <div class="skill-bar">
+                      <div
+                        class="skill-progress gradient-bg"
+                        style="width: 95%"
+                      ></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-sm font-medium text-gray-700"
+                        >Public Speaking</span
+                      >
+                      <span class="text-xs text-gray-500">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                      <div
+                        class="skill-progress gradient-bg"
+                        style="width: 90%"
+                      ></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-sm font-medium text-gray-700"
+                        >Kerja Sama Tim</span
+                      >
+                      <span class="text-xs text-gray-500">92%</span>
+                    </div>
+                    <div class="skill-bar">
+                      <div
+                        class="skill-progress gradient-bg"
+                        style="width: 92%"
+                      ></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Hard Skills -->
+              <div>
+                <h3 class="text-lg font-semibold text-gray-800 mb-4">
+                  Hard Skills
+                </h3>
+                <div class="space-y-4">
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-sm font-medium text-gray-700"
+                        >Presentasi Yang baik</span
+                      >
+                      <span class="text-xs text-gray-500">88%</span>
+                    </div>
+                    <div class="skill-bar">
+                      <div
+                        class="skill-progress gradient-bg"
+                        style="width: 88%"
+                      ></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-sm font-medium text-gray-700"
+                        >Negosiasi</span
+                      >
+                      <span class="text-xs text-gray-500">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                      <div
+                        class="skill-progress gradient-bg"
+                        style="width: 85%"
+                      ></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-sm font-medium text-gray-700"
+                        >Pelatihan Tim</span
+                      >
+                      <span class="text-xs text-gray-500">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                      <div
+                        class="skill-progress gradient-bg"
+                        style="width: 90%"
+                      ></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Achievement Section -->
+          <div class="py-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+              <span
+                class="w-8 h-8 rounded-full gradient-bg text-white flex items-center justify-center mr-3"
+                >A</span
+              >
+              Prestasi
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="bg-blue-50 rounded-lg p-6">
+                <div class="flex items-start">
+                  <div
+                    class="gradient-bg text-white rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0 mr-4"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"
+                      ></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-gray-800 mb-1">
+                      Communication skill
+                    </h3>
+                    <p class="text-gray-600 text-sm">
+                      Dinobatkan sebagai Communication skill terbaik
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="bg-blue-50 rounded-lg p-6">
+                <div class="flex items-start">
+                  <div
+                    class="gradient-bg text-white rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0 mr-4"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"
+                      ></path>
+                      <circle cx="8.5" cy="7" r="4"></circle>
+                      <line x1="20" y1="8" x2="20" y2="14"></line>
+                      <line x1="23" y1="11" x2="17" y2="11"></line>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-gray-800 mb-1">
+                      Pelatih Tim Terbaik
+                    </h3>
+                    <p class="text-gray-600 text-sm">
+                      Diakui atas kontribusi dalam melatih anggota tim baru
+                      dengan efektif karena dalam komunikasi yang baik dan
+                      pendekatan yang cepat
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="mt-8 bg-white rounded-2xl floating-card p-6">
+          <h2 class="text-xl font-bold text-center text-gray-800 mb-6">
+            Hubungi Saya
+          </h2>
+          <div class="flex flex-wrap justify-center gap-4">
+            <div class="flex items-center">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#4a6cf7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                ></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span class="ml-2 text-gray-600">marchvenx@gmail.com</span>
+            </div>
+            <div class="flex items-center">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#4a6cf7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                ></path>
+              </svg>
+              <span class="ml-2 text-gray-600">+62 852-8012-8215</span>
+            </div>
+            <div class="flex items-center">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#4a6cf7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span class="ml-2 text-gray-600"
+                >Alamat jalan kerendang raya
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Trigger skill bar animations on page load
+      document.addEventListener("DOMContentLoaded", function () {
+        const skillBars = document.querySelectorAll(".skill-progress");
+
+        // Reset widths first
+        skillBars.forEach((bar) => {
+          bar.style.width = "0";
+        });
+
+        // Animate after a short delay
+        setTimeout(() => {
+          skillBars.forEach((bar) => {
+            const targetWidth =
+              bar.parentElement.previousElementSibling.lastElementChild
+                .textContent;
+            bar.style.width = targetWidth;
+          });
+        }, 300);
+      });
+    </script>
+  </body>
+</html>
